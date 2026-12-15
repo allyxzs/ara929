@@ -1,0 +1,272 @@
+{
+  "familia": {
+    "nome": "ARA 9xx — Inteligência & Pesquisa",
+    "hub": "ARA 929 — Central de Inteligência",
+    "total": 29,
+    "primeiro": 900,
+    "ultimo": 928
+  },
+  "catalogo": [
+    {
+      "numero": 900,
+      "nome": "Orquestrador Multiagente",
+      "funcao": "equipes de agentes trabalhando juntas",
+      "linguagem": "Go",
+      "porta": 9000,
+      "objeto": "central de despacho ferroviário",
+      "repo": "allyxzs/ara900"
+    },
+    {
+      "numero": 901,
+      "nome": "Pesquisa Profunda",
+      "funcao": "investigação longa com fontes e evidências",
+      "linguagem": "TypeScript",
+      "porta": 9010,
+      "objeto": "dossiê de investigador com barbante",
+      "repo": "allyxzs/ara901"
+    },
+    {
+      "numero": 902,
+      "nome": "Previsão & Cenários",
+      "funcao": "futuros prováveis, sinais fracos e apostas",
+      "linguagem": "Python",
+      "porta": 9020,
+      "objeto": "barômetro de latão",
+      "repo": "allyxzs/ara902"
+    },
+    {
+      "numero": 903,
+      "nome": "Grafos de Conhecimento",
+      "funcao": "entidades, relações e perguntas complexas",
+      "linguagem": "Rust",
+      "porta": 9030,
+      "objeto": "carta celeste de constelações",
+      "repo": "allyxzs/ara903"
+    },
+    {
+      "numero": 904,
+      "nome": "Gêmeo Digital",
+      "funcao": "réplicas vivas de sistemas, casas e cidades",
+      "linguagem": "Go",
+      "porta": 9040,
+      "objeto": "maquete de casa em corte",
+      "repo": "allyxzs/ara904"
+    },
+    {
+      "numero": 905,
+      "nome": "Simulação Social",
+      "funcao": "sociedades simuladas para testar ideias",
+      "linguagem": "TypeScript",
+      "porta": 9050,
+      "objeto": "praça de cidadezinha vista de cima",
+      "repo": "allyxzs/ara905"
+    },
+    {
+      "numero": 906,
+      "nome": "Robótica",
+      "funcao": "percepção, planejamento e controle de robôs",
+      "linguagem": "Python",
+      "porta": 9060,
+      "objeto": "bancada com braço robótico",
+      "repo": "allyxzs/ara906"
+    },
+    {
+      "numero": 907,
+      "nome": "Visão Computacional",
+      "funcao": "máquinas que enxergam e entendem cenas",
+      "linguagem": "Rust",
+      "porta": 9070,
+      "objeto": "câmera de fole antiga",
+      "repo": "allyxzs/ara907"
+    },
+    {
+      "numero": 908,
+      "nome": "Semântica",
+      "funcao": "significado, contexto e linguagem profunda",
+      "linguagem": "Go",
+      "porta": 9080,
+      "objeto": "fichário de biblioteca",
+      "repo": "allyxzs/ara908"
+    },
+    {
+      "numero": 909,
+      "nome": "Raciocínio",
+      "funcao": "lógica, prova e resolução de problemas difíceis",
+      "linguagem": "TypeScript",
+      "porta": 9090,
+      "objeto": "lousa de demonstração com giz",
+      "repo": "allyxzs/ara909"
+    },
+    {
+      "numero": 910,
+      "nome": "Memória Longa",
+      "funcao": "memória persistente e seletiva para agentes",
+      "linguagem": "Python",
+      "porta": 9100,
+      "objeto": "arquivo de gavetas de madeira",
+      "repo": "allyxzs/ara910"
+    },
+    {
+      "numero": 911,
+      "nome": "Aprendizado Contínuo",
+      "funcao": "agentes que melhoram com a experiência",
+      "linguagem": "Rust",
+      "porta": 9110,
+      "objeto": "escada de treino de academia antiga",
+      "repo": "allyxzs/ara911"
+    },
+    {
+      "numero": 912,
+      "nome": "Ética & Alinhamento",
+      "funcao": "valores, limites e decisões responsáveis",
+      "linguagem": "Go",
+      "porta": 9120,
+      "objeto": "balança de tribunal",
+      "repo": "allyxzs/ara912"
+    },
+    {
+      "numero": 913,
+      "nome": "Segurança de IA",
+      "funcao": "defesa contra abusos, injeções e vazamentos",
+      "linguagem": "TypeScript",
+      "porta": 9130,
+      "objeto": "porta blindada de cofre",
+      "repo": "allyxzs/ara913"
+    },
+    {
+      "numero": 914,
+      "nome": "Interpretabilidade",
+      "funcao": "por que o modelo decidiu o que decidiu",
+      "linguagem": "Python",
+      "porta": 9140,
+      "objeto": "microscópio de latão",
+      "repo": "allyxzs/ara914"
+    },
+    {
+      "numero": 915,
+      "nome": "Ciência Aberta",
+      "funcao": "papers, dados e reprodutibilidade para todos",
+      "linguagem": "Rust",
+      "porta": 9150,
+      "objeto": "estante de biblioteca pública",
+      "repo": "allyxzs/ara915"
+    },
+    {
+      "numero": 916,
+      "nome": "Descoberta Científica",
+      "funcao": "hipóteses, experimentos e análise assistida",
+      "linguagem": "Go",
+      "porta": 9160,
+      "objeto": "bancada de laboratório com frascos",
+      "repo": "allyxzs/ara916"
+    },
+    {
+      "numero": 917,
+      "nome": "Clima & Planeta",
+      "funcao": "dados climáticos, riscos e adaptação",
+      "linguagem": "TypeScript",
+      "porta": 9170,
+      "objeto": "globo terrestre de mesa",
+      "repo": "allyxzs/ara917"
+    },
+    {
+      "numero": 918,
+      "nome": "Espaço",
+      "funcao": "astronomia, missões e o céu em tempo real",
+      "linguagem": "Python",
+      "porta": 9180,
+      "objeto": "observatório com cúpula e telescópio",
+      "repo": "allyxzs/ara918"
+    },
+    {
+      "numero": 919,
+      "nome": "Biologia Computacional",
+      "funcao": "genomas, proteínas e vida em dados",
+      "linguagem": "Rust",
+      "porta": 9190,
+      "objeto": "fita de sequenciamento",
+      "repo": "allyxzs/ara919"
+    },
+    {
+      "numero": 920,
+      "nome": "Economia & Mercados",
+      "funcao": "sinais, ciclos e leitura de mercados",
+      "linguagem": "Go",
+      "porta": 9200,
+      "objeto": "pregão antigo com fita ticker",
+      "repo": "allyxzs/ara920"
+    },
+    {
+      "numero": 921,
+      "nome": "Cidades Inteligentes",
+      "funcao": "mobilidade, serviços e vida urbana em dados",
+      "linguagem": "TypeScript",
+      "porta": 9210,
+      "objeto": "planta de cidade em mesa de urbanismo",
+      "repo": "allyxzs/ara921"
+    },
+    {
+      "numero": 922,
+      "nome": "Energia",
+      "funcao": "geração, rede e transição energética inteligente",
+      "linguagem": "Python",
+      "porta": 9220,
+      "objeto": "usina em corte com turbinas",
+      "repo": "allyxzs/ara922"
+    },
+    {
+      "numero": 923,
+      "nome": "Transporte Autônomo",
+      "funcao": "veículos que percebem, decidem e dirigem",
+      "linguagem": "Rust",
+      "porta": 9230,
+      "objeto": "pista de testes vista de cima",
+      "repo": "allyxzs/ara923"
+    },
+    {
+      "numero": 924,
+      "nome": "Saúde de Precisão",
+      "funcao": "pesquisa médica personalizada e evidências",
+      "linguagem": "Go",
+      "porta": 9240,
+      "objeto": "bancada de laboratório clínico",
+      "repo": "allyxzs/ara924"
+    },
+    {
+      "numero": 925,
+      "nome": "Educação do Futuro",
+      "funcao": "tutores, currículos vivos e novas escolas",
+      "linguagem": "TypeScript",
+      "porta": 9250,
+      "objeto": "sala de aula com trilha de pegadas",
+      "repo": "allyxzs/ara925"
+    },
+    {
+      "numero": 926,
+      "nome": "Interfaces Neurais",
+      "funcao": "cérebro e máquina conversando",
+      "linguagem": "Python",
+      "porta": 9260,
+      "objeto": "capacete de eletrodos com osciloscópio",
+      "repo": "allyxzs/ara926"
+    },
+    {
+      "numero": 927,
+      "nome": "Computação Quântica",
+      "funcao": "algoritmos e simuladores do mundo quântico",
+      "linguagem": "Rust",
+      "porta": 9270,
+      "objeto": "esfera de Bloch de latão",
+      "repo": "allyxzs/ara927"
+    },
+    {
+      "numero": 928,
+      "nome": "Vida Artificial",
+      "funcao": "evolução, emergência e criaturas digitais",
+      "linguagem": "Go",
+      "porta": 9280,
+      "objeto": "terrário de vidro com criaturinhas",
+      "repo": "allyxzs/ara928"
+    }
+  ]
+}
